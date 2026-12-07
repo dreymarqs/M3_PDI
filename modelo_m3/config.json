@@ -1,0 +1,21 @@
+{
+  "arquivo_modelo": "modelo_final.keras",
+  "rede": "MobileNetV2",
+  "tamanho_entrada": 96,
+  "metodo_upscaling": "fsrcnn",
+  "escala": 3,
+  "usar_clahe": true,
+  "classes": [
+    "avião",
+    "automóvel",
+    "pássaro",
+    "gato",
+    "cervo",
+    "cachorro",
+    "sapo",
+    "cavalo",
+    "navio",
+    "caminhão"
+  ],
+  "acuracia_teste": 0.8416000008583069
+}

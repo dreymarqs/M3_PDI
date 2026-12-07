@@ -1,0 +1,7 @@
+tensorflow>=2.16
+opencv-contrib-python>=4.8,<5
+numpy
+matplotlib
+scikit-learn
+scikit-image
+jupyter
